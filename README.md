@@ -12,13 +12,11 @@
 ![Author](https://img.shields.io/badge/Author-DARK%20IBRAHIM-black)
 
 [![GitHub](https://img.shields.io/badge/GitHub-darkibrahim193--tech-black)](https://github.com/darkibrahim193-tech)
-[![Facebook](https://img.shields.io/badge/Facebook-DARK%20IBRAHIM-blue)](https://www.facebook.com/profile.php?id=61580661413217)
 [![Telegram](https://img.shields.io/badge/Telegram-%40Hunter__1B4H14-blue)](https://t.me/Hunter_1B4H14)
 
 ```
 Developer: DARK IBRAHIM
 GitHub:    https://github.com/darkibrahim193-tech
-Facebook:  https://www.facebook.com/profile.php?id=61580661413217
 Telegram:  https://t.me/Hunter_1B4H14
 ```
 
@@ -102,6 +100,6 @@ This tool is for educational purposes and authorized security testing only. Only
 
 <div align="center">
 
-Made by **DARK IBRAHIM** - Cyber Security Expert & Bug Hunter - [GitHub](https://github.com/darkibrahim193-tech) - [Facebook](https://www.facebook.com/profile.php?id=61580661413217) - [Telegram](https://t.me/Hunter_1B4H14)
+Made by **DARK IBRAHIM** - Cyber Security Expert & Bug Hunter - [GitHub](https://github.com/darkibrahim193-tech) - [Telegram](https://t.me/Hunter_1B4H14)
 
 </div>
